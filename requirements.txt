@@ -1,0 +1,4 @@
+homr[cpu]
+music21
+musicxml
+pymupdf
