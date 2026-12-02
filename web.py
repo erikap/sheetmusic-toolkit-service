@@ -484,6 +484,8 @@ def omr_conversion(file_id):
         if title:
             log("Using %r as the score title", title)
             _set_musicxml_title(musicxml_path, title)
+        # The input is a PDF, so name the output after it without the extension.
+        name = Path(file.get("name", {}).get("value", "score.pdf")).stem + ".musicxml"
         stored = _store(
             URIRef(file["file"]["value"]),
             name,
